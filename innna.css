@@ -1,0 +1,22 @@
+p.intro:first-letter {
+font-size: 200%;}
+p.intro:first-line {
+font-weight: bold;}
+a:link {
+color: darkcyan;
+text-decoration: underline;}
+a:visited {
+color:darkblue;}
+a:hover {
+color: white;
+text-decoration: highlight;}
+a:active {
+color: darkcyan;}
+p.one {
+overflow: hidden;}
+p.two {
+overflow: scroll;}
+p.one {
+overflow: hidden;}
+p.two {
+overflow: scroll;}
